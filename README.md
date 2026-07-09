@@ -26,7 +26,13 @@ Goals
 - Continuously learn and improve
 
 Featured Projects
+
  Coming soon...
+## 🌐 Live Demo
+
+**Student Management System**
+
+🔗 https://jonathan-sms.freehosting.dev/student-system/
 
 Connect with Me
 
